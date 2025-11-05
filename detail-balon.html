@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail - Terbang di Atas Awan</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery-bundle.min.css" />
+    
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Tambahan untuk kursor yang menunjukkan gambar bisa diklik */
+        #galeri-balon-artikel img[data-src] {
+            cursor: pointer;
+        }
+
+        /* Style untuk thumbnails tambahan */
+        .gallery-thumbnails {
+            display: flex;
+            flex-wrap: wrap; 
+            gap: 10px;
+            margin-top: 20px;
+            justify-content: flex-start;
+
+            /* Ini untuk menyembunyikan semua gambar thumbnail kecil dari tampilan */
+            display: none; 
+        }
+
+        .gallery-thumbnails img {
+            width: 100px; /* Ukuran thumbnail */
+            height: 70px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+        .gallery-thumbnails img:hover {
+            border-color: #FF6F61; /* Border warna lucu saat hover */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">Jelajah Ceria 🌈</a></div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#destinasi">Destinasi</a></li>
+                <li><a href="index.html#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <article class="detail-content" id="galeri-balon-artikel">
+            
+            <img src="https://share.google/images/9NAVktpLKhVkwZZ7T" 
+                 alt="Ilustrasi Balon Udara Utama" 
+                 data-src="https://images.unsplash.com/photo-1571771190975-abc2b60b73c4"
+                 data-sub-html="<h4>Balon Udara Cappadocia - Pemandangan Utama</h4><p>Pagi yang indah di Cappadocia.</p>">
+            
+            
+            <div class="gallery-thumbnails">
+                <img src="https://share.google/images/9NAVktpLKhVkwZZ7T" 
+                     data-src="https://images.unsplash.com/photo-1571771190975-abc2b60b73c4"
+                     alt="Balon Udara 1"
+                     data-sub-html="<h4>Pemandangan Lembah</h4><p>Balon warna-warni melintasi lembah.</p>">
+                
+                <img src="https://images.unsplash.com/photo-1525287394605-c081f8019661" 
+                     data-src="https://images.unsplash.com/photo-1525287394605-c081f8019661"
+                     alt="Balon Udara 2"
+                     data-sub-html="<h4>Balon Pelangi Ceria</h4><p>Dari dekat kelihatan coraknya.</p>">
+
+                <img src="https://images.unsplash.com/photo-1520442341062-a5d6f8261e47" 
+                     data-src="https://images.unsplash.com/photo-1520442341062-a5d6f8261e47"
+                     alt="Balon Udara 3"
+                     data-sub-html="<h4>Festival di Udara</h4><p>Rame-rame terbang bareng.</p>">
+
+                <img src="https://images.unsplash.com/photo-1541389445831-2beffc18151f" 
+                     data-src="https://images.unsplash.com/photo-1541389445831-2beffc18151f"
+                     alt="Balon Udara 4"
+                     data-sub-html="<h4>Pagi yang Damai</h4><p>Balon sendiri menembus fajar.</p>">
+                
+                <img src="https://images.unsplash.com/photo-1605282287736-109337583f70" 
+                     data-src="https://images.unsplash.com/photo-1605282287736-109337583f70"
+                     alt="Balon Udara 5"
+                     data-sub-html="<h4>Detail Balon Cantik</h4><p>Corak dan warnanya memukau.</p>">
+
+            </div>
+            
+            
+            <h1>Terbang di Atas Awan</h1>
+            
+            <p>Ini dia Cappadocia, Turki! Tempat paling ajaib di dunia untuk naik balon udara. Bayangkan kamu terbang pelan-pelan di atas cerobong-cerobong batu aneh (namanya 'fairy chimneys') pas matahari terbit.</p>
+            <p>Ratusan balon warna-warni lainnya bakal terbang bareng kamu. Pemandangannya? Wah, kayak di film fantasi! Langitnya berubah warna jadi oranye, pink, dan ungu. Ini pengalaman yang nggak bakal kamu lupain seumur hidup.</p>
+            <p><strong>Klik gambar utama di atas</strong> untuk melihat galeri foto lengkapnya (total 13 foto)!</p>
+            
+            <a href="index.html#destinasi" class="cta-button">Lihat Destinasi Lain</a>
+
+        </article>
+
+    </main>
+
+    <footer>
+        <p>Dibuat dengan Ceria oleh Giri Alvino🦄 &copy; 2025</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/thumbnail/lg-thumbnail.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/zoom/lg-zoom.min.js"></script>
+
+    <script type="text/javascript">
+        lightGallery(document.getElementById('galeri-balon-artikel'), {
+            plugins: [lgThumbnail, lgZoom],
+            selector: 'img[data-src]', 
+            speed: 500,
+            licenseKey: '0000-0000-000-0000',
+            download: false 
+        });
+    </script>
+
+</body>
+</html>

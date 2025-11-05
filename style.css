@@ -1,0 +1,341 @@
+/* 🌈 Font & Warna Dasar */
+body {
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff7fc;
+    color: #333;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* 🌟 Header & Navigasi */
+header {
+    background-color: #ffb3c6;
+    padding: 15px 40px;
+    box-shadow: 0 4px 10px rgba(255, 182, 193, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    animation: fadeDown 0.8s ease-out;
+}
+
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-weight: 800;
+    font-size: 1.4rem;
+    color: white;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffe8f0;
+    text-shadow: 0 0 6px white;
+}
+
+/* 🌈 Hero Section */
+.hero {
+    background: linear-gradient(135deg, #ffd6e0 0%, #ffc8dd 50%, #bde0fe 100%);
+    color: #333;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    margin-bottom: 10px;
+    animation: floatUp 1.5s ease-out;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease-in;
+}
+
+.cta-button {
+    background-color: #ff80ab;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+    display: inline-block;
+    animation: bounce 2s infinite ease-in-out;
+}
+
+.cta-button:hover {
+    background-color: #ff5c8a;
+    transform: scale(1.1);
+}
+
+/* 💫 Efek Mengambang di Hero */
+.hero::before, .hero::after {
+    content: "✨";
+    position: absolute;
+    font-size: 2rem;
+    opacity: 0.6;
+    animation: sparkle 5s infinite ease-in-out;
+}
+
+.hero::before {
+    top: 20%;
+    left: 10%;
+    animation-delay: 0.5s;
+}
+
+.hero::after {
+    bottom: 15%;
+    right: 15%;
+    animation-delay: 1.5s;
+}
+
+@keyframes sparkle {
+    0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.7; }
+    50% { transform: translateY(-10px) rotate(15deg); opacity: 1; }
+}
+
+/* 🏝️ Destinasi Section */
+.destinations {
+    padding: 60px 20px;
+    text-align: center;
+    animation: fadeIn 1.2s ease-in;
+}
+
+.destinations h2 {
+    color: #ff6f91;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background-color: #fff;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    transform: scale(1);
+    opacity: 0;
+    animation: popIn 1s forwards;
+}
+
+.card:nth-child(odd) {
+    animation-delay: 0.3s;
+}
+.card:nth-child(even) {
+    animation-delay: 0.6s;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+    color: #ff5c8a;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 8px 18px rgba(255, 182, 193, 0.5);
+}
+
+.card-link {
+    text-decoration: none;
+}
+
+/* 🧁 Galeri Lucu */
+.gallery {
+    text-align: center;
+    margin: 60px auto;
+}
+
+.gallery h2 {
+    color: #ff6f91;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.gallery img {
+    width: 250px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(255, 182, 193, 0.4);
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(255, 128, 171, 0.5);
+}
+
+/* 🐰 Sembunyikan gambar tambahan (tetap bisa dipanggil oleh LightGallery) */
+.gallery-thumbnails {
+    visibility: hidden;
+    position: absolute;
+    height: 0;
+    overflow: hidden;
+}
+
+/* 💌 Formulir Kontak */
+.contact-form {
+    background-color: #fff0f6;
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+.contact-form h2 {
+    color: #ff6f91;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.contact-form p {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+    max-width: 500px;
+    margin-inline: auto;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ffd6e0;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #ff80ab;
+    box-shadow: 0 0 6px rgba(255, 128, 171, 0.5);
+}
+
+.submit-button {
+    background-color: #ff80ab;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #ff5c8a;
+    transform: scale(1.05);
+}
+
+/* 🦄 Footer */
+footer {
+    background-color: #ffb3c6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    animation: fadeIn 2s ease-in;
+}
+
+/* 📱 Responsif untuk HP */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        background-color: #ffb3c6;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .gallery img {
+        width: 180px;
+    }
+}
+
+/* ✨ Animasi */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes floatUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}

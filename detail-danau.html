@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail - Danau Sebening Kaca</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        #galeri-danau-artikel img[data-src] { cursor: pointer; }
+        .gallery-thumbnails { display: none; } /* Sembunyikan semua thumbnail */
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">Jelajah Ceria 🌈</a></div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#destinasi">Destinasi</a></li>
+                <li><a href="index.html#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="detail-content" id="galeri-danau-artikel">
+            
+            <img src="https://images.unsplash.com/photo-1602734800310-0d3f25c751b2" 
+                 alt="Ilustrasi Danau di Pegunungan"
+                 data-src="https://images.unsplash.com/photo-1602734800310-0d3f25c751b2"
+                 data-sub-html="<h4>Danau Sebening Kaca</h4><p>Pantulan gunung di air yang tenang.</p>">
+            
+            <div class="gallery-thumbnails">
+                <img data-src="https://images.unsplash.com/photo-1602734800310-0d3f25c751b2" alt="Danau jernih 1">
+                <img data-src="https://images.unsplash.com/photo-1501785888061-b95c3a5e8c15" alt="Danau di Italia 2">
+                <img data-src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Rumah di pinggir danau 3">
+                <img data-src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07" alt="Pantulan sempurna 4">
+                <img data-src="https://images.unsplash.com/photo-1440581532454-ab6f6733d647" alt="Kano di danau 5">
+                <img data-src="https://images.unsplash.com/photo-1476610182043-3f5e5ab9a5d1" alt="Danau Moraine 6">
+                <img data-src="https://images.unsplash.com/photo-1506869612700-fe0b0d472260" alt="Orang di perahu 7">
+                <img data-src="https://images.unsplash.com/photo-1508660803507-e836f339611f" alt="Air terjun ke danau 8">
+                <img data-src="https://images.unsplash.com/photo-1433838552652-f9a46b332c40" alt="Ikan di air jernih 9">
+                <img data-src="https://images.unsplash.com/photo-1439853949127-fa6478210008" alt="Batu-batu di dasar 10">
+                <img data-src="https://images.unsplash.com/photo-1505765050516-f72dc3c24033" alt="Jembatan kayu 11">
+                <img data-src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce" alt="Danau biru toska 12">
+                <img data-src="httpsD://images.unsplash.com/photo-1463288889813-c209c31206c6" alt="Kabut pagi di danau 13">
+            </div>
+            
+            <h1>Danau Sebening Kaca</h1>
+            <p>Ada tempat-tempat di dunia ini di mana air danaunya begitu tenang dan jernih, sampai-sampai terlihat seperti cermin raksasa. Tempat seperti ini biasanya ada di pegunungan, jauh dari keramaian kota.</p>
+            <p>Saat pagi hari, kamu bisa melihat pantulan sempurna dari gunung, awan, dan langit di permukaan airnya. Udaranya sejuk dan segar. <strong>Klik gambar utama di atas</strong> untuk melihat 13 foto danau sebening kaca lainnya!</p>
+            
+            <a href="index.html#destinasi" class="cta-button">Lihat Destinasi Lain</a>
+        </article>
+    </main>
+    <footer>
+        <p>Dibuat dengan Ceria oleh Giri Alvino🦄 &copy; 2025</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/thumbnail/lg-thumbnail.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/zoom/lg-zoom.min.js"></script>
+    <script type="text/javascript">
+        lightGallery(document.getElementById('galeri-danau-artikel'), {
+            plugins: [lgThumbnail, lgZoom],
+            selector: 'img[data-src]',
+            speed: 500,
+            licenseKey: '0000-0000-000-0000',
+            download: false
+        });
+    </script>
+</body>
+</html>

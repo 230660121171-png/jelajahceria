@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail - Berenang Penuh Gaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        #galeri-kolam-artikel img[data-src] { cursor: pointer; }
+        .gallery-thumbnails { display: none; } /* Sembunyikan semua thumbnail */
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">Jelajah Ceria 🌈</a></div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#destinasi">Destinasi</a></li>
+                <li><a href="index.html#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="detail-content" id="galeri-kolam-artikel">
+            
+            <img src="https://images.unsplash.com/photo-1533105079780-b3b066236c90" 
+                 alt="Ilustrasi Kolam Renang Lucu"
+                 data-src="https://images.unsplash.com/photo-1533105079780-b3b066236c90"
+                 data-sub-html="<h4>Berenang Penuh Gaya</h4><p>Waktunya santai dengan pelampung flamingo!</p>">
+            
+            <div class="gallery-thumbnails">
+                <img data-src="https://images.unsplash.com/photo-1533105079780-b3b066236c90" alt="Pelampung Flamingo 1">
+                <img data-src="https://images.unsplash.com/photo-1505624198338-38e00141c2c3" alt="Pelampung Donat Lucu 2">
+                <img data-src="https://images.unsplash.com/photo-1567839330262-f2f50519c636" alt="Pelampung Unicorn 3">
+                <img data-src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4" alt="Sarapan di kolam 4">
+                <img data-src="https://images.unsplash.com/photo-1542642240-620513d2ab72" alt="Kolam renang nanas 5">
+                <img data-src="https://images.unsplash.com/photo-1530501831139-38b4f2347c23" alt="Minuman di pinggir kolam 6">
+                <img data-src="https://images.unsplash.com/photo-1557850226-9e6b211d1b38" alt="Kaki di dalam air 7">
+                <img data-src="https://images.unsplash.com/photo-1507525428034-b723a99e4b5b" alt="Kolam di pinggir pantai 8">
+                <img data-src="https://images.unsplash.com/photo-1559401604-0d7f955196d4" alt="Pelampung angsa 9">
+                <img data-src="https://images.unsplash.com/photo-1499557358917-211d5f75c604" alt="Santai baca buku 10">
+                <img data-src="https://images.unsplash.com/photo-1517094215442-d33694017c6b" alt="Kolam renang malam hari 11">
+                <img data-src="https://images.unsplash.com/photo-1560790681-3093633e0e6a" alt="Kacamata hitam lucu 12">
+                <img data-src="https://images.unsplash.com/photo-1559556363-6e3e1e237265" alt="Pelampung semangka 13">
+            </div>
+            
+            <h1>Berenang Penuh Gaya</h1>
+            <p>Siapa bilang berenang gitu-gitu aja? Di 'pool club' yang keren, berenang itu soal gaya! Tempat ini didesain khusus buat kamu yang mau santai tapi tetap kelihatan kece.</p>
+            <p>Kamu bisa sewa pelampung (floaties) lucu bentuk flamingo, unicorn, atau donat raksasa. <strong>Klik gambar utama di atas</strong> untuk melihat 13 ide foto lucu lainnya di kolam renang!</p>
+            
+            <a href="index.html#destinasi" class="cta-button">Lihat Destinasi Lain</a>
+        </article>
+    </main>
+    <footer>
+        <p>Dibuat dengan Ceria oleh Giri Alvino🦄 &copy; 2025</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/thumbnail/lg-thumbnail.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/zoom/lg-zoom.min.js"></script>
+    <script type="text/javascript">
+        lightGallery(document.getElementById('galeri-kolam-artikel'), {
+            plugins: [lgThumbnail, lgZoom],
+            selector: 'img[data-src]',
+            speed: 500,
+            licenseKey: '0000-0000-000-0000',
+            download: false
+        });
+    </script>
+</body>
+</html>

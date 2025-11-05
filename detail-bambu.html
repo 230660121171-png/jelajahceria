@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail - Hutan Bambu Ajaib</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery-bundle.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+        margin: 0;
+        font-family: 'Nunito', sans-serif;
+        background-color: #f5f9f5;
+        color: #333;
+    }
+
+    header {
+        background-color: #81c784;
+        color: white;
+        padding: 15px 0;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav {
+        width: 90%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav .logo a {
+        color: white;
+        font-weight: 800;
+        text-decoration: none;
+        font-size: 1.3rem;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        text-decoration: underline;
+    }
+
+    main {
+        width: 90%;
+        max-width: 900px;
+        margin: 40px auto;
+    }
+
+    .detail-content {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        padding: 20px;
+        text-align: center;
+    }
+
+    .detail-content img[data-src] {
+        width: 100%;
+        max-width: 800px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+        transition: transform 0.3s ease;
+        cursor: pointer;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    .detail-content img[data-src]:hover {
+        transform: scale(1.03);
+    }
+
+    .bamboo-gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .bamboo-gallery img {
+        width: 160px;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+    }
+
+    .bamboo-gallery img:hover {
+        transform: scale(1.1);
+        box-shadow: 0 6px 12px rgba(129, 199, 132, 0.6);
+    }
+
+    .cta-button {
+        display: inline-block;
+        background: #81c784;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 30px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: background 0.3s;
+        margin-top: 30px;
+    }
+
+    .cta-button:hover {
+        background: #66bb6a;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #a5d6a7;
+        color: #fff;
+        margin-top: 50px;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+    }
+
+    @media (max-width: 600px) {
+        nav ul {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .bamboo-gallery img {
+            width: 120px;
+            height: 120px;
+        }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><a href="index.html">Jelajah Ceria 🌿</a></div>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="index.html#destinasi">Destinasi</a></li>
+        <li><a href="index.html#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="detail-content" id="galeri-bambu-artikel">
+
+      <!-- 🌿 Gambar utama -->
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+           alt="Hutan Bambu Ajaib"
+           data-src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+
+      <h1>Hutan Bambu Ajaib</h1>
+      <p>Selamat datang di Hutan Bambu Arashiyama, Kyoto. Begitu kamu melangkah masuk, rasanya seperti masuk ke dunia lain. Kamu akan dikelilingi oleh ribuan pohon bambu yang menjulang tinggi ke langit.</p>
+      <p>Suasananya tenang, damai, dan penuh keajaiban alam 🌿✨. Klik gambar di bawah untuk melihat pemandangan bambu lainnya yang menenangkan jiwa!</p>
+
+      <!-- 🌿 Galeri Bambu -->
+      <div class="bamboo-gallery">
+        <img src="https://images.unsplash.com/photo-1549887534-3db1bd59dcca"
+             data-src="https://images.unsplash.com/photo-1549887534-3db1bd59dcca" alt="Lorong Bambu Jepang">
+
+        <img src="https://images.unsplash.com/photo-1570092746014-4736b956ec9b"
+             data-src="https://images.unsplash.com/photo-1570092746014-4736b956ec9b" alt="Bambu Hijau Kyoto">
+
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+             data-src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Lorong Bambu Mistis">
+
+        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b"
+             data-src="https://images.unsplash.com/photo-1518837695005-2083093ee35b" alt="Hutan Bambu Tenang">
+
+        <img src="https://images.unsplash.com/photo-1552883530-8b1e1d0b3b53"
+             data-src="https://images.unsplash.com/photo-1552883530-8b1e1d0b3b53" alt="Pohon Bambu Tinggi">
+
+        <img src="https://images.unsplash.com/photo-1589510101824-709f7d6a546d"
+             data-src="https://images.unsplash.com/photo-1589510101824-709f7d6a546d" alt="Daun Bambu Lembut">
+
+        <img src="https://images.unsplash.com/photo-1525362081669-2b476bb628c4"
+             data-src="https://images.unsplash.com/photo-1525362081669-2b476bb628c4" alt="Cahaya di Hutan Bambu">
+
+        <img src="https://images.unsplash.com/photo-1550130206-09c313a216c5"
+             data-src="https://images.unsplash.com/photo-1550130206-09c313a216c5" alt="Bambu Jepang Asli">
+      </div>
+
+      <a href="index.html#destinasi" class="cta-button">Lihat Destinasi Lain</a>
+    </article>
+  </main>
+
+  <footer>
+    <p>Dibuat dengan Ceria oleh Giri Alvino🦄 &copy; 2025</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/thumbnail/lg-thumbnail.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/zoom/lg-zoom.min.js"></script>
+  <script>
+    lightGallery(document.getElementById('galeri-bambu-artikel'), {
+      plugins: [lgThumbnail, lgZoom],
+      selector: 'img[data-src]',
+      speed: 500,
+      licenseKey: '0000-0000-000-0000',
+      download: false
+    });
+  </script>
+</body>
+</html>

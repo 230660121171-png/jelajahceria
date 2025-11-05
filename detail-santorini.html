@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail - Desa Putih Biru</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        #galeri-santorini-artikel img[data-src] { cursor: pointer; }
+        .gallery-thumbnails { display: none; } /* Sembunyikan semua thumbnail */
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">Jelajah Ceria 🌈</a></div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#destinasi">Destinasi</a></li>
+                <li><a href="index.html#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="detail-content" id="galeri-santorini-artikel">
+            
+            <img src="https://images.unsplash.com/photo-1533104033042-185c1a709a34" 
+                 alt="Ilustrasi Santorini Yunani"
+                 data-src="https://images.unsplash.com/photo-1533104033042-185c1a709a34"
+                 data-sub-html="<h4>Desa Putih Biru</h4><p>Pemandangan ikonik Santorini, Yunani.</p>">
+            
+            <div class="gallery-thumbnails">
+                <img data-src="https://images.unsplash.com/photo-1533104033042-185c1a709a34" alt="Santorini 1">
+                <img data-src="https://images.unsplash.com/photo-1516484056208-39615d1c02c9" alt="Kubah biru 2">
+                <img data-src="https://images.unsplash.com/photo-1559942263-6f568620cff4" alt="Sunset di Oia 3">
+                <img data-src="https://images.unsplash.com/photo-1549923300-8d5815611eab" alt="Pintu biru lucu 4">
+                <img data-src="https://images.unsplash.com/photo-1563789031959-5f00b84015f6" alt="Bunga pink cantik 5">
+                <img data-src="https://images.unsplash.com/photo-1519046904884-53103b34b206" alt="Pemandangan laut 6">
+                <img data-src="https://images.unsplash.com/photo-1537996194471-e657e97616d8" alt="Kolam renang di tebing 7">
+                <img data-src="https://images.unsplash.com/photo-1512756291343-c0a9616d1a22" alt="Jalan setapak 8">
+                <img data-src="https://images.unsplash.com/photo-1535311824410-d867c513f508" alt="Kucing lucu 9">
+                <img data-src="https://images.unsplash.com/photo-1574681366115-f629087e59b2" alt="Makan malam romantis 10">
+                <img data-src="https://images.unsplash.com/photo-1574403664131-042c1b3f9453" alt="Bangunan putih 11">
+                <img data-src="https://images.unsplash.com/photo-1561338814-162779cce8e2" alt="Lonceng gereja 12">
+                <img data-src="https://images.unsplash.com/photo-1539651044670-3152292d326f" alt="Keledai lucu 13">
+            </div>
+            
+            <h1>Desa Putih Biru</h1>
+            <p>Inilah Santorini, Yunani! Pulau ini terkenal di seluruh dunia karena pemandangannya yang ikonik. Bangunan-bangunan di sini dicat putih bersih, kontras banget sama atap gerejanya yang berbentuk kubah dan dicat biru cerah.</p>
+            <p>Semua bangunan ini berada di tepi tebing yang menghadap langsung ke laut biru. <strong>Klik gambar utama di atas</strong> untuk melihat 13 foto super estetik dari Santorini!</p>
+            
+            <a href="index.html#destinasi" class="cta-button">Lihat Destinasi Lain</a>
+        </article>
+    </main>
+    <footer>
+        <p>Dibuat dengan Ceria oleh Giri Alvino🦄 &copy; 2025</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/thumbnail/lg-thumbnail.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/zoom/lg-zoom.min.js"></script>
+    <script type="text/javascript">
+        lightGallery(document.getElementById('galeri-santorini-artikel'), {
+            plugins: [lgThumbnail, lgZoom],
+            selector: 'img[data-src]',
+            speed: 500,
+            licenseKey: '0000-0000-000-0000',
+            download: false
+        });
+    </script>
+</body>
+</html>

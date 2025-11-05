@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Ceria - Petualangan Lucu!</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<script>
+    const elements = document.querySelectorAll('.card, .contact-form, .hero-content');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('show');
+            }
+        });
+    }, { threshold: 0.2 });
+
+    elements.forEach(el => observer.observe(el));
+</script>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">Jelajah Ceria 🌈</a>
+            </div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="#destinasi">Destinasi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Ayo Berpetualang ke Tempat Ajaib!</h1>
+                <h1>bersama Giri Alvino</h1>
+                <p>Temukan sudut-sudut paling lucu dan berwarna di dunia. Petualangan menantimu!</p>
+                <a href="#destinasi" class="cta-button">Mulai Jelajah! ✨</a>
+            </div>
+        </section>
+
+        <section id="destinasi" class="destinations">
+            <h2>Destinasi Paling Gemas 💖</h2>
+            <div class="card-container">
+                
+                <a href="detail-balon.html" class="card-link">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1571771190975-abc2b60b73c4" alt="Ilustrasi Balon Udara">
+                        <h3>Terbang di Atas Awan</h3>
+                        <p>Lihat dunia dari atas balon udara warna-warni di Cappadocia. Seru banget!</p>
+                    </div>
+                </a>
+                
+                <a href="detail-pantai.html" class="card-link">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206" alt="Ilustrasi Pantai Pink">
+                        <h3>Pantai Pink Cantik</h3>
+                        <p>Bermain di pantai dengan pasir berwarna pink. Seperti di negeri dongeng!</p>
+                    </div>
+                </a>
+                
+                <a href="detail-kolam.html" class="card-link">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1533105079780-b3b066236c90" alt="Ilustrasi Kolam Renang Lucu">
+                        <h3>Berenang Penuh Gaya</h3>
+                        <p>Bersantai di kolam renang lucu dengan pelampung flamingo. Waktunya foto!</p>
+                    </div>
+                </a>
+
+                <a href="detail-bambu.html" class="card-link">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1542316841-32c3909e75d0" alt="Ilustrasi Hutan Bambu Jepang">
+                        <h3>Hutan Bambu Ajaib</h3>
+                        <p>Jalan-jalan santai di hutan bambu Arashiyama, Kyoto. Rasanya damai banget!</p>
+                    </div>
+                </a>
+
+                <a href="detail-santorini.html" class="card-link">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1533104033042-185c1a709a34" alt="Ilustrasi Santorini Yunani">
+                        <h3>Desa Putih Biru</h3>
+                        <p>Berfoto di Santorini, Yunani. Semua bangunan putih bersih dengan atap biru!</p>
+                    </div>
+                </a>
+
+                <a href="detail-danau.html" class="card-link">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1602734800310-0d3f25c751b2" alt="Ilustrasi Danau di Pegunungan">
+                        <h3>Danau Sebening Kaca</h3>
+                        <p>Melihat pantulan gunung di danau yang airnya jernih banget. Keren abis!</p>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <section id="kontak" class="contact-form">
+            <h2>Hubungi Kami 💌</h2>
+            <p>Punya pertanyaan atau ide petualangan? Kasih tau kami!</p>
+            
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="nama">Nama Kamu:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Tulis nama gemasmu..." required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Kamu:</label>
+                    <input type="email" id="email" name="email" placeholder="Email untuk balasan..." required>
+                </div>
+                <div class="form-group">
+                    <label for="pesan">Pesan Kamu:</label>
+                    <textarea id="pesan" name="pesan" rows="5" placeholder="Cerita di sini..."></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="submit-button">Kirim Pesan!</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Dibuat dengan Ceria oleh Kamu 🦄 &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
